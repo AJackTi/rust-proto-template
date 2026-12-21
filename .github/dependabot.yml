@@ -8,3 +8,6 @@ updates:
     directory: "/"
     schedule:
       interval: weekly
+    ignore:
+      # The MSRV job pins dtolnay/rust-toolchain to 1.85.0 on purpose.
+      - dependency-name: "dtolnay/rust-toolchain"
