@@ -1,0 +1,37 @@
+syntax = "proto3";
+
+package catalog.v1;
+
+import "google/protobuf/struct.proto";
+import "google/protobuf/timestamp.proto";
+
+// Product category.
+enum Category {
+  CATEGORY_UNSPECIFIED = 0;
+  CATEGORY_BOOKS = 1;
+  CATEGORY_ELECTRONICS = 2;
+  CATEGORY_CLOTHING = 3;
+}
+
+// A product listed in the catalogue.
+message Product {
+  string id = 1;
+  string name = 2;
+  string description = 3;
+  double price = 4;
+  int64 stock = 5;
+  bool active = 6;
+  repeated string tags = 7;
+  map<string, string> attributes = 8;
+  Category category = 9;
+  google.protobuf.Timestamp created_at = 10;
+  google.protobuf.Struct extra = 11;
+  repeated Variant variants = 12;
+
+  // A purchasable variant of a product.
+  message Variant {
+    string sku = 1;
+    string label = 2;
+    double price_delta = 3;
+  }
+}

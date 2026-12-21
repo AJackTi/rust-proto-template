@@ -1,0 +1,8 @@
+# Clippy configuration (see docs/proto-standard.md).
+# A bool argument at a call site is unreadable; prefer a two-variant enum or
+# two methods instead.
+max-fn-params-bools = 0
+
+# Tests use unwrap/println as assertions and diagnostics.
+allow-unwrap-in-tests = true
+allow-print-in-tests = true

@@ -1,0 +1,47 @@
+syntax = "proto3";
+
+package catalog.v1;
+
+import "catalog/v1/product.proto";
+import "common/v1/header.proto";
+
+service CatalogService {
+  // Returns one product by id.
+  rpc GetProduct (GetProductRequest) returns (GetProductResponse);
+
+  // Lists products filtered by category and free-text query.
+  rpc ListProducts (ListProductsRequest) returns (ListProductsResponse);
+
+  // Streams product updates for a category.
+  rpc WatchProducts (WatchProductsRequest) returns (stream WatchProductsResponse);
+}
+
+message GetProductRequest {
+  common.v1.RequestHeader header = 1;
+  string id = 2;
+}
+
+message GetProductResponse {
+  Product product = 1;
+}
+
+message ListProductsRequest {
+  common.v1.RequestHeader header = 1;
+  common.v1.PageRequest page = 2;
+  Category category = 3;
+  string query = 4;
+}
+
+message ListProductsResponse {
+  repeated Product products = 1;
+  common.v1.PageResponse page = 2;
+}
+
+message WatchProductsRequest {
+  common.v1.RequestHeader header = 1;
+  Category category = 2;
+}
+
+message WatchProductsResponse {
+  Product product = 1;
+}

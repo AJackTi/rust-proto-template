@@ -1,0 +1,33 @@
+syntax = "proto3";
+
+package greeter.v1;
+
+import "google/protobuf/struct.proto";
+import "google/protobuf/timestamp.proto";
+
+// Delivery priority of a greeting.
+enum Priority {
+  PRIORITY_UNSPECIFIED = 0;
+  PRIORITY_LOW = 1;
+  PRIORITY_NORMAL = 2;
+  PRIORITY_HIGH = 3;
+}
+
+// A single greeting returned by GreeterService.
+message Greeting {
+  string id = 1;
+  string message = 2;
+  string author = 3;
+  repeated string tags = 4;
+  map<string, string> metadata = 5;
+  google.protobuf.Timestamp created_at = 6;
+  google.protobuf.Struct extra = 7;
+  Priority priority = 8;
+  Translation translation = 9;
+
+  // Localised version of a greeting.
+  message Translation {
+    string language = 1;
+    string text = 2;
+  }
+}

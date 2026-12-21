@@ -1,0 +1,22 @@
+syntax = "proto3";
+
+package common.v1;
+
+// Request metadata attached to every call.
+message RequestHeader {
+  string request_id = 1;
+  string trace_id = 2;
+}
+
+// Page-based pagination parameters shared by list endpoints.
+message PageRequest {
+  int32 page = 1;
+  int32 page_size = 2;
+}
+
+// Pagination metadata returned alongside a page of results.
+message PageResponse {
+  int64 total = 1;
+  int32 page = 2;
+  int32 page_size = 3;
+}

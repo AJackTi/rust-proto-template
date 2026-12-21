@@ -1,0 +1,60 @@
+syntax = "proto3";
+
+package greeter.v1;
+
+import "common/v1/header.proto";
+import "greeter/v1/greeting.proto";
+
+service GreeterService {
+  // Returns a single greeting.
+  rpc SayHello (SayHelloRequest) returns (SayHelloResponse);
+
+  // Streams up to `count` greetings to the caller.
+  rpc StreamGreetings (StreamGreetingsRequest) returns (stream StreamGreetingsResponse);
+
+  // Collects a client stream of greeting requests and replies once.
+  rpc CollectGreetings (stream CollectGreetingsRequest) returns (CollectGreetingsResponse);
+
+  // Exchanges a bidirectional stream of greeting requests and greetings.
+  rpc ChatGreetings (stream ChatGreetingsRequest) returns (stream ChatGreetingsResponse);
+}
+
+message SayHelloRequest {
+  common.v1.RequestHeader header = 1;
+  string name = 2;
+  string language = 3;
+}
+
+message SayHelloResponse {
+  Greeting greeting = 1;
+}
+
+message StreamGreetingsRequest {
+  common.v1.RequestHeader header = 1;
+  string name = 2;
+  int32 count = 3;
+}
+
+message StreamGreetingsResponse {
+  Greeting greeting = 1;
+}
+
+message CollectGreetingsRequest {
+  common.v1.RequestHeader header = 1;
+  string name = 2;
+  string language = 3;
+}
+
+message CollectGreetingsResponse {
+  Greeting greeting = 1;
+}
+
+message ChatGreetingsRequest {
+  common.v1.RequestHeader header = 1;
+  string name = 2;
+  string language = 3;
+}
+
+message ChatGreetingsResponse {
+  Greeting greeting = 1;
+}

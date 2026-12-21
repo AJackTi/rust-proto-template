@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="Rust Protobuf / gRPC Template">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1b1f2a"/>
+      <stop offset="100%" stop-color="#0d1017"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#f74c00"/>
+      <stop offset="100%" stop-color="#ffb454"/>
+    </linearGradient>
+    <linearGradient id="blue" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#7aa2f7"/>
+      <stop offset="100%" stop-color="#bb9af7"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="320" rx="28" fill="url(#bg)"/>
+  <rect x="1" y="1" width="1198" height="318" rx="27" fill="none" stroke="#2a3142" stroke-width="2"/>
+
+  <circle cx="1030" cy="70" r="110" fill="url(#accent)" opacity="0.16"/>
+  <circle cx="1120" cy="250" r="130" fill="url(#blue)" opacity="0.12"/>
+
+  <!-- terminal-style decorative window -->
+  <g transform="translate(860 92)">
+    <rect width="270" height="150" rx="14" fill="#11151f" stroke="#2a3142" stroke-width="2"/>
+    <circle cx="22" cy="20" r="5" fill="#ff5f56"/>
+    <circle cx="40" cy="20" r="5" fill="#ffbd2e"/>
+    <circle cx="58" cy="20" r="5" fill="#27c93f"/>
+    <text x="20" y="58" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15" fill="#9aa5ce">$ cargo test</text>
+    <text x="20" y="82" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15" fill="#73daca">21 messages ok</text>
+    <text x="20" y="106" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15" fill="#73daca">7 RPCs ok</text>
+    <text x="20" y="130" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15" fill="#ffb454">$ buf lint ok</text>
+  </g>
+
+  <text x="64" y="82" font-family="ui-sans-serif, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="17" font-weight="700" letter-spacing="3" fill="#ffb454">TEMPLATE</text>
+  <text x="64" y="152" font-family="ui-sans-serif, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="52" font-weight="800" fill="#e6edf7">Rust Protobuf / gRPC Template</text>
+  <text x="64" y="196" font-family="ui-sans-serif, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="20" fill="#9aa5ce">Versioned schema · prost + tonic · protox codegen (no protoc) · buf STANDARD · exhaustive conformance</text>
+
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="16" font-weight="600">
+    <rect x="64" y="234" width="92" height="38" rx="19" fill="#1f2737" stroke="#7aa2f7" stroke-width="1.5"/>
+    <text x="110" y="259" text-anchor="middle" fill="#7aa2f7">prost</text>
+    <rect x="168" y="234" width="92" height="38" rx="19" fill="#1f2737" stroke="#ffb454" stroke-width="1.5"/>
+    <text x="214" y="259" text-anchor="middle" fill="#ffb454">tonic</text>
+    <rect x="272" y="234" width="104" height="38" rx="19" fill="#1f2737" stroke="#73daca" stroke-width="1.5"/>
+    <text x="324" y="259" text-anchor="middle" fill="#73daca">protox</text>
+    <rect x="388" y="234" width="72" height="38" rx="19" fill="#1f2737" stroke="#bb9af7" stroke-width="1.5"/>
+    <text x="424" y="259" text-anchor="middle" fill="#bb9af7">buf</text>
+    <rect x="472" y="234" width="176" height="38" rx="19" fill="#1f2737" stroke="#9aa5ce" stroke-width="1.5"/>
+    <text x="560" y="259" text-anchor="middle" fill="#c0caf5">prost-reflect</text>
+    <rect x="660" y="234" width="142" height="38" rx="19" fill="#1f2737" stroke="#9aa5ce" stroke-width="1.5"/>
+    <text x="731" y="259" text-anchor="middle" fill="#c0caf5">cargo-deny</text>
+  </g>
+</svg>
