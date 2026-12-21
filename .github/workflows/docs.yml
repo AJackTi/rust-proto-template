@@ -24,6 +24,22 @@ jobs:
       - uses: actions/configure-pages@v6
       - name: Build rustdoc
         run: cargo doc --workspace --no-deps
+      - name: Create docs landing redirect
+        run: |
+          crate="$(python3 -c 'import json, subprocess; print(json.loads(subprocess.check_output(["cargo", "metadata", "--no-deps", "--format-version", "1"]))["packages"][0]["name"].replace("-", "_"))')"
+          cat > target/doc/index.html <<EOF
+          <!doctype html>
+          <html lang="en">
+            <head>
+              <meta charset="utf-8">
+              <meta http-equiv="refresh" content="0; url=${crate}/index.html">
+              <title>${crate} documentation</title>
+            </head>
+            <body>
+              <p>Redirecting to <a href="${crate}/index.html">${crate} documentation</a>…</p>
+            </body>
+          </html>
+          EOF
       - uses: actions/upload-pages-artifact@v5
         with:
           path: target/doc

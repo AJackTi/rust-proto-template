@@ -9,6 +9,7 @@
 ![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)
 
 [![CI](https://github.com/AJackTi/rust-proto-template/actions/workflows/ci.yml/badge.svg)](https://github.com/AJackTi/rust-proto-template/actions/workflows/ci.yml)
+[![Docs](https://img.shields.io/badge/docs-rustdoc-blue)](https://ajackti.github.io/rust-proto-template/)
 
 A production-ready, **verifiable** template for a standalone Rust protobuf/gRPC
 repository — the Rust counterpart of a dedicated `proto` repo. It owns the `.proto`
@@ -255,6 +256,7 @@ laptop: ~150 ns encode / ~500 ns decode for the populated `Product`, ~22 ns enco
 
 ## Documentation
 
+- Hosted API docs (rustdoc): <https://ajackti.github.io/rust-proto-template/>
 - [docs/proto-standard.md](docs/proto-standard.md) — architecture, generated API
   conventions, build pipeline, how to change protos, testing standard, decisions.
 - [docs/publishing.md](docs/publishing.md) — checklist to publish and promote the repo
