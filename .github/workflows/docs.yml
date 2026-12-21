@@ -24,7 +24,7 @@ jobs:
       - uses: actions/configure-pages@v5
       - name: Build rustdoc
         run: cargo doc --workspace --no-deps
-      - uses: actions/upload-pages-artifact@v3
+      - uses: actions/upload-pages-artifact@v5
         with:
           path: target/doc
 
