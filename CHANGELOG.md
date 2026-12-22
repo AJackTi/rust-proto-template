@@ -42,5 +42,6 @@ All notable changes to this template are documented here. The format follows
 
 ### Fixed
 
-- README banner: shortened the subtitle and moved the terminal artwork so the text no
-  longer overlaps.
+- README banner: shortened the subtitle, moved the terminal artwork so the text no
+  longer overlaps, clipped the decorative artwork to the rounded frame, and restored the
+  "exhaustive conformance" wording.
