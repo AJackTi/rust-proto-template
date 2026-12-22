@@ -39,3 +39,8 @@ All notable changes to this template are documented here. The format follows
   post hook running `fill-template.sh --no-test`; CI job `template-cargo-generate`
   generates a project with `cargo generate` and tests it.
 - Documentation: `README.md`, `docs/proto-standard.md`, `proto/README.md`.
+
+### Fixed
+
+- README banner: shortened the subtitle and moved the terminal artwork so the text no
+  longer overlaps.

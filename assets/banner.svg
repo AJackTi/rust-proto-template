@@ -21,7 +21,7 @@
   <circle cx="1120" cy="250" r="130" fill="url(#blue)" opacity="0.12"/>
 
   <!-- terminal-style decorative window -->
-  <g transform="translate(860 92)">
+  <g transform="translate(892 92)">
     <rect width="270" height="150" rx="14" fill="#11151f" stroke="#2a3142" stroke-width="2"/>
     <circle cx="22" cy="20" r="5" fill="#ff5f56"/>
     <circle cx="40" cy="20" r="5" fill="#ffbd2e"/>
@@ -34,7 +34,7 @@
 
   <text x="64" y="82" font-family="ui-sans-serif, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="17" font-weight="700" letter-spacing="3" fill="#ffb454">TEMPLATE</text>
   <text x="64" y="152" font-family="ui-sans-serif, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="52" font-weight="800" fill="#e6edf7">Rust Protobuf / gRPC Template</text>
-  <text x="64" y="196" font-family="ui-sans-serif, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="20" fill="#9aa5ce">Versioned schema · prost + tonic · protox codegen (no protoc) · buf STANDARD · exhaustive conformance</text>
+  <text x="64" y="196" font-family="ui-sans-serif, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="18" fill="#9aa5ce">Versioned schema · prost + tonic · protox (no protoc) · buf STANDARD · exhaustive tests</text>
 
   <g font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="16" font-weight="600">
     <rect x="64" y="234" width="92" height="38" rx="19" fill="#1f2737" stroke="#7aa2f7" stroke-width="1.5"/>
